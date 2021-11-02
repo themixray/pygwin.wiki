@@ -1,4 +1,10 @@
 Welcome to the pygwin docs!
+## How To Install
+1. [Download](https://github.com/themixray/pygwin/archive/refs/heads/main.zip) the library.
+2. Move the pygwin folder next to your main python file.
+3. Try to import library.
+Your project tree should look something like this:
+![Tree](https://media.discordapp.net/attachments/899333770975543326/905050365060349962/unknown.png)
 ## Quick Start
 A simple game.
 ```python
