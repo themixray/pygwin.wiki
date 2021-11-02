@@ -15,8 +15,16 @@ pygwin.close()
 ```
 Returns **None**
 ## Get events
-Get window events.
+Get events.
 ```python
 pygwin.getEvents()
 ```
 Returns **list**
+## Ram limit
+Set ram limit.
+```python
+pygwin.ramLimit(bytes)
+```
+* **bytes** Bytes
+
+Returns **None**
