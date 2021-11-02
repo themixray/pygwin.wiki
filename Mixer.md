@@ -89,17 +89,17 @@ music.queue()
 Returns **None**
 ### Volume
 #### Get volume
-Get sound volume.
+Get music volume.
 ```python
-sound.volume
+music.volume
 ```
 Returns **int**
 #### Set volume
-Set sound volume.
+Set music volume.
 ```python
-sound.volume = volume
+music.volume = volume
 ```
-* **volume** Sound volume
+* **volume** Music volume
 
 Returns **int**
 ### Position
