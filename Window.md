@@ -1,3 +1,4 @@
+**This class inherits the surface class.**
 ## Create
 [Create window.](https://github.com/themixray/pygwin/wiki/Basics#create)
 ## Close
