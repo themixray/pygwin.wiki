@@ -14,3 +14,9 @@ Close library.
 pygwin.close()
 ```
 Returns **None**
+## Get events
+Get window events.
+```python
+pygwin.getEvents()
+```
+Returns **list**
