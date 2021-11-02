@@ -5,7 +5,7 @@ pygwin.image.load(path)
 ```
 * **path** Path to the image.
 
-Returns **surface**
+Returns **surface**/**list**
 ## Save
 Save surface to the image.
 ```python
