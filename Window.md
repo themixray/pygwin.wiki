@@ -45,3 +45,30 @@ Get window size.
 win.size
 ```
 Returns **tuple**
+## Set icon
+Set window icon.
+```python
+win.icon(path)
+```
+* **path** Path to window icon.
+
+Returns **None**
+## Fullscreen
+Toogle window fullscreen.
+```python
+win.fullscreen()
+```
+Returns **None**
+## Get fps
+Get window fps.
+```python
+win.fps
+win.rawFps
+```
+Returns **int**/**float**
+## Get HWND
+Get window HWND.
+```python
+win.hwnd
+```
+Returns **int**
