@@ -9,7 +9,7 @@ pygwin.create(title=None, size=(0,0), icon=None)
 
 Returns **win**
 ## Close
-Clsoe window.
+Close library.
 ```python
 pygwin.close()
 ```
