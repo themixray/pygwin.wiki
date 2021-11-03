@@ -250,6 +250,20 @@ loadingBar.step(count=1)
 * **count** Step count
 
 Returns **None**
+### Set loaded
+Set loading bar loaded
+```python
+loadingBar.set(x)
+```
+* **x** Loaded
+
+Returns **None**
+### Get loaded
+Get loading bar loaded
+```python
+loadingBar.loaded
+```
+Returns **int**
 ### Reset
 Reset loading bar
 ```python
