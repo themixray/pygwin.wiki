@@ -112,6 +112,12 @@ Destroy widget.
 widget.destroy()
 ```
 Returns **None**
+### Get surface
+Get widget surface.
+```python
+widget.surface
+```
+Returns **surface**
 ## Label
 **This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
 ### Init
