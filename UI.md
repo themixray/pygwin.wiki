@@ -1,1 +1,318 @@
+### Example
+```python
+import pygwin
+
+win = pygwin.create('UI example',(300,260))
+menu = pygwin.ui.menu(win)
+
+menu.put(pygwin.ui.label('Label'),(10,10))
+menu.put(pygwin.ui.button('Button'),(10,50))
+menu.put(pygwin.ui.entry('Entry'),(10,100))
+loadbar = pygwin.ui.loadingBar(250,25)
+menu.put(loadbar,(10,150))
+menu.put(pygwin.ui.scrollBar(250),(10,170))
+menu.put(pygwin.ui.checkBox(25,borderWidth=2),(10,220))
+menu.put(pygwin.ui.label('Checkbox',20),(45,225))
+
+run = True
+while run:
+    for event in pygwin.getEvents():
+        if event.type == pygwin.QUIT:
+            run = False
+    menu.draw()
+
+    loadbar.step()
+    if loadbar.loaded >= loadbar.length:
+        loadbar.reset()
+
+    win.update(30)
+pygwin.close()
+```
+![Window](https://media.discordapp.net/attachments/899333770975543326/905457177102258176/unknown.png)
+## Menu
+### Init
+Initialization a menu
+```python
+pygwin.ui.menu(win, bg=(128,128,128))
+```
+* **win** Window/Surface for menu
+* **bg** Background color of menu
+
+Returns **menu**
+### Draw
+Draw menu
+```python
+menu.draw()
+```
+Returns **None**
+### Put
+Put widget to the menu
+```python
+menu.put(widget, (x, y), page=0)
+```
+* **widget** Widget
+* **x** Widget x
+* **y** Widget y
+* **page** Widget page name
+
+Returns **None**
+### Select page
+Select local page
+```python
+menu.selectPage(page)
+```
+* **page** Page name
+
+Returns **None**
+### Get page
+Get local page
+```python
+menu.getPage(page)
+```
+* **page** Page name
+
+Returns **str**
+### Get widgets
+Get page widgets
+```python
+menu.getWidgets(page=0)
+```
+* **page** Page name
+
+Returns **list**
 ## Widget
+### Init
+Initialization a widget
+```python
+pygwin.ui.widget(surface)
+```
+* **surface** Surface for widget
+
+Returns **widget**
+### Draw
+Draw widget.
+```python
+widget.draw(win, (x, y))
+```
+* **win** Window/Surface for widget
+* **x** Widget x
+* **y** Widget y
+
+Returns **None**
+### On/off
+On/off widget.
+```python
+widget.on()
+widget.off()
+```
+Returns **None**
+### Destroy
+Destroy widget.
+```python
+widget.destroy()
+```
+Returns **None**
+## Label
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization a label
+```python
+pygwin.ui.label(text,size=30,color=(0,0,0),
+                font=pygwin.font.defaultFont)
+```
+* **text** Label text
+* **size** Font size
+* **color** Font color
+* **font** Font
+
+Returns **widget**
+## Image
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization a image
+```python
+pygwin.ui.image(path)
+```
+* **path** Image path
+
+Returns **widget**
+## Button
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization a button
+```python
+pygwin.ui.button(text,func=lambda:None,fontSize=30,
+                 font=pygame.font.defaultFont,
+                 width=None,height=None,bg=(70,70,70),
+                 fg=(180,180,200),afg=(50,50,50),
+                 abg=(200,200,200),borderColor=(50,50,50),
+                 borderWidth=5)
+```
+* **text** Button text
+* **func** Click callback
+* **fontSize** Font size
+* **font** Font
+* **width** Button width
+* **height** Button height
+* **bg** Button background color
+* **fg** Button foreground color
+* **afg** Button active foreground color
+* **abg** Button active background color
+* **borderColor** Border color
+* **borderWidth** Border width
+
+Returns **widget**
+## Entry
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization an entry
+```python
+pygwin.ui.entry(hint='',fontSize=30,
+                font=pygame.font.defaultFont,
+                bg=(70,70,70),fg=(180,180,200),
+                afg=(50,50,50),abg=(200,200,200),
+                hintColor=(100,100,100),
+                lineColor=(200,200,200),
+                borderColor=(50,50,50),
+                borderWidth=5,width=None,
+                height=None)
+```
+* **hint** Entry hint
+* **fontSize** Font size
+* **font** Font
+* **bg** Entry background color
+* **fg** Entry foreground color
+* **afg** Entry active foreground color
+* **abg** Entry active background color
+* **hintColor** Entry hint font color
+* **lineColor** Entry tick line color
+* **borderColor** Border color
+* **borderWidth** Border width
+* **width** Entry width
+* **height** Entry height
+
+Returns **widget**
+### Get text
+Get text to entry
+```python
+entry.get()
+```
+Returns **str**
+### Insert
+Insert text to entry
+```python
+entry.insert(text)
+```
+* **text** Text
+
+Returns **None**
+### Delete
+Delete symbols from entry
+```python
+entry.delete(symbols=1)
+```
+* **symbols** Symbols count
+
+Returns **None**
+## Loading bar
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization a loading bar
+```python
+pygwin.ui.loadingBar(width,
+                     height=50,
+                     length=100,
+                     bg=(70,70,70),
+                     loadedColor=(50,200,50),
+                     borderColor=(50,50,50),
+                     borderWidth=5)
+```
+* **width** Loading bar width
+* **height** Loading bar height
+* **height** Loading bar length
+* **bg** Loading bar background color
+* **loadedColor** Color of loaded rect
+* **borderColor** Border color
+* **borderWidth** Border width
+
+Returns **widget**
+### Step
+Step loading bar
+```python
+loadingBar.step(count=1)
+```
+* **count** Step count
+
+Returns **None**
+### Reset
+Reset loading bar
+```python
+loadingBar.reset()
+```
+Returns **None**
+## Scroll bar
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization a scroll bar
+```python
+pygwin.ui.scrollBar(width,
+                    bg=(70,70,70),
+                    fg=(50,200,50),
+                    horizontal=True)
+```
+* **width** Scroll bar width/height
+* **bg** Scroll bar background color
+* **fg** Scroll bar foreground color
+* **horizontal** Is scroll bar horizontal
+
+Returns **widget**
+### Get
+Get scroll bar value
+```python
+scrollBar.get()
+```
+Returns **int**
+### Set
+Set scroll bar value
+```python
+scrollBar.set(x)
+```
+* **x** Scroll bar value
+
+Returns **None**
+## Checkbox
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization a scroll bar
+```python
+pygwin.ui.checkBox(width=50,
+                   bg=(180,180,180),
+                   fg=(50,180,50),
+                   afg=(70,200,70),
+                   abg=(120,120,120),
+                   borderColor=(220,220,220),
+                   borderWidth=5)
+```
+* **width** Checkbox size
+* **bg** Checkbox background color
+* **fg** Checkbox foreground color
+* **afg** Checkbox active foreground color
+* **abg** Checkbox active background color
+* **borderColor** Checkbox border color
+* **borderWidth** Checkbox border width
+
+Returns **widget**
+### Get
+Get checkbox value
+```python
+checkBox.get()
+```
+Returns **int**
+### Set
+Set checkbox value
+```python
+checkBox.set(x)
+```
+* **x** Checkbox value
+
+Returns **None**
