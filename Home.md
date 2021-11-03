@@ -18,6 +18,7 @@ Your project tree should look something like this:
 * inputs
 * pydub
 * ctypes
+* bz2
 ## Quick Start
 A simple game.
 ```python
