@@ -17,7 +17,7 @@ Your project tree should look something like this:
 * pillow
 * inputs
 * pydub
-* evdev
+* ctypes
 ## Quick Start
 A simple game.
 ```python
