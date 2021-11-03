@@ -84,9 +84,9 @@ Returns **surface**
 ## Scale
 Scale surface.
 ```python
-surface.scale(rect)
+surface.scale(size)
 ```
-* **rect** Rect
+* **size** size
 
 Returns **surface**
 ## Rotate
