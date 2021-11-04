@@ -8,7 +8,7 @@ Your project tree should look something like this:
 
 ![Tree](https://media.discordapp.net/attachments/899333770975543326/905050365060349962/unknown.png)
 
-**Libraries to be installed:**
+**Libraries to should be installed:**
 * datetime
 * tempfile
 * pywin32
