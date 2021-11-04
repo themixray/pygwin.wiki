@@ -10,7 +10,7 @@ menu.put(pygwin.ui.button('Button'),(10,50))
 menu.put(pygwin.ui.entry('Entry'),(10,100))
 loadbar = pygwin.ui.loadingBar(250,25)
 menu.put(loadbar,(10,150))
-menu.put(pygwin.ui.scrollBar(250),(10,170))
+menu.put(pygwin.ui.slider(250),(10,170))
 menu.put(pygwin.ui.checkBox(25,borderWidth=2),(10,220))
 menu.put(pygwin.ui.label('Checkbox',20),(45,225))
 
