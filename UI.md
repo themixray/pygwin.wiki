@@ -275,7 +275,7 @@ Returns **None**
 ### Get loaded
 Get loading bar loaded
 ```python
-loadingBar.loaded
+loadingBar.get()
 ```
 Returns **int**
 ### Reset
