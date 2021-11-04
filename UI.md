@@ -112,6 +112,17 @@ Destroy widget.
 widget.destroy()
 ```
 Returns **None**
+### Config
+Configure widget.
+```python
+widget.config(parameter=value,
+              parameter0=value0
+              parameter1=value1...)
+```
+* **parameter** Parameter (ex. surface)
+* **value** Value (ex. surface((20,21)))
+
+Returns **None**
 ### Get surface
 Get widget surface.
 ```python
