@@ -341,7 +341,7 @@ Get checkbox value
 ```python
 checkBox.get()
 ```
-Returns **int**
+Returns **bool**
 ### Set
 Set checkbox value
 ```python
