@@ -91,7 +91,7 @@ Returns **tuple**
 ## Is visible
 Check is window visible
 ```python
-winvisible
+win.visible
 ```
 Returns **bool**
 ## Hide
