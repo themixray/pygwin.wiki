@@ -15,19 +15,19 @@ pygwin.image.save(surface, dest)
 * **dest** Destination path.
 
 Returns **None**
-## To bytes
-Surface to bytes.
+## To string
+Surface to string.
 ```python
-pygwin.image.toBytes(surface)
+pygwin.image.toString(surface)
 ```
 * **surface** Surface.
 
-Returns **bytes**
-## From bytes
+Returns **str**
+## From string
 Surface from string.
 ```python
-pygwin.image.fromBytes(string)
+pygwin.image.fromString(string)
 ```
-* **string** Bytes.
+* **string** String.
 
 Returns **surface**
