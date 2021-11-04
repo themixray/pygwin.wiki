@@ -35,7 +35,7 @@ Get console title
 pygwin.console.title
 ```
 Returns **tuple**
-### Set tile
+### Set title
 Set console title
 ```python
 pygwin.console.title = title
