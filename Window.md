@@ -73,3 +73,56 @@ Get window HWND.
 win.hwnd
 ```
 Returns **int**
+## Move
+Move window
+```python
+win.move(x, y)
+```
+* **x** Window x
+* **y** Window y
+
+Returns **None**
+## Get position
+Get window position
+```python
+win.position
+```
+Returns **tuple**
+## Is visible
+Check is window visible
+```python
+winvisible
+```
+Returns **bool**
+## Hide
+Hide window
+```python
+win.hide()
+```
+Returns **None**
+## Show
+Show window
+```python
+win.show()
+```
+Returns **None**
+## Focus
+Focus window
+```python
+win.focus()
+```
+Returns **None**
+## Unfocus
+Unfocus window
+```python
+win.unfocus()
+```
+Returns **None**
+## Screenshot
+Screenshot window
+```python
+win.screenshot(path)
+```
+* **path** Destination path
+
+Returns **str**
