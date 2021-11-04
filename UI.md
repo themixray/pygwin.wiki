@@ -284,34 +284,34 @@ Reset loading bar
 loadingBar.reset()
 ```
 Returns **None**
-## Scroll bar
+## Slider
 **This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
 ### Init
-Initialization a scroll bar
+Initialization a slider
 ```python
-pygwin.ui.scrollBar(width,
-                    bg=(70,70,70),
-                    fg=(50,200,50),
-                    horizontal=True)
+pygwin.ui.slider(width,
+                 bg=(70,70,70),
+                 fg=(50,200,50),
+                 horizontal=True)
 ```
-* **width** Scroll bar width/height
-* **bg** Scroll bar background color
-* **fg** Scroll bar foreground color
-* **horizontal** Is scroll bar horizontal
+* **width** Slider width/height
+* **bg** Slider background color
+* **fg** Slider foreground color
+* **horizontal** Is slider horizontal
 
 Returns **widget**
 ### Get
-Get scroll bar value
+Get slider value
 ```python
-scrollBar.get()
+slider.get()
 ```
 Returns **int**
 ### Set
-Set scroll bar value
+Set slider value
 ```python
-scrollBar.set(x)
+slider.set(x)
 ```
-* **x** Scroll bar value
+* **x** Slider value
 
 Returns **None**
 ## Checkbox
