@@ -173,19 +173,21 @@ Returns **widget**
 ### Init
 Initialization an entry
 ```python
-pygwin.ui.entry(hint='',fontSize=30,
-                font=pygame.font.defaultFont,
+pygwin.ui.entry(hint='',fontSize=30,font=_df,
+                width=None,height=None,
                 bg=(70,70,70),fg=(180,180,200),
-                afg=(50,50,50),abg=(200,200,200),
+                afg=(200,200,200),abg=(50,50,50),
                 hintColor=(100,100,100),
                 lineColor=(200,200,200),
                 borderColor=(50,50,50),
-                borderWidth=5,width=None,
-                height=None)
+                borderWidth=5,maxSymbols=None,
+                whitelist=None,blacklist=[])
 ```
 * **hint** Entry hint
 * **fontSize** Font size
 * **font** Font
+* **width** Entry width
+* **height** Entry height
 * **bg** Entry background color
 * **fg** Entry foreground color
 * **afg** Entry active foreground color
@@ -194,8 +196,9 @@ pygwin.ui.entry(hint='',fontSize=30,
 * **lineColor** Entry tick line color
 * **borderColor** Border color
 * **borderWidth** Border width
-* **width** Entry width
-* **height** Entry height
+* **maxSymbols** Max symbols to insert
+* **whitelist** Whitelist to insert
+* **blacklist** Blacklist to insert
 
 Returns **widget**
 ### Get text
