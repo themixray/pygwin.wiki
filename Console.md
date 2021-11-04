@@ -29,13 +29,13 @@ pygwin.console.position
 ```
 Returns **tuple**
 ## Title
-## Get title
+### Get title
 Get console title
 ```python
 pygwin.console.title
 ```
 Returns **tuple**
-## Set tile
+### Set tile
 Set console title
 ```python
 pygwin.console.title = title
