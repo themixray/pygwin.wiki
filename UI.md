@@ -7,11 +7,14 @@ menu = pygwin.ui.menu(win)
 
 menu.put(pygwin.ui.label('Label'),(10,10))
 menu.put(pygwin.ui.button('Button'),(10,50))
-menu.put(pygwin.ui.entry('Entry'),(10,100))
+menu.put(pygwin.ui.entry('Entry',width=100),(10,100))
+menu.put(pygwin.ui.keySelect('Key',width=100),(120,100))
 loadbar = pygwin.ui.loadingBar(250,25)
 menu.put(loadbar,(10,150))
-menu.put(pygwin.ui.slider(250),(10,170))
-menu.put(pygwin.ui.checkBox(25,borderWidth=2),(10,220))
+slider = pygwin.ui.slider(250)
+menu.put(slider,(10,170))
+cb = pygwin.ui.checkBox(25,borderWidth=2)
+menu.put(cb,(10,220))
 menu.put(pygwin.ui.label('Checkbox',20),(45,225))
 
 run = True
@@ -20,11 +23,12 @@ while run:
         if event.type == pygwin.QUIT:
             run = False
     menu.draw()
-
-    loadbar.step()
-    if loadbar.loaded >= loadbar.length:
-        loadbar.reset()
-
+    if cb.get():
+        loadbar.set(slider.get())
+    else:
+        loadbar.step()
+        if loadbar.get() == loadbar.length:
+            loadbar.set(0)
     win.update(30)
 pygwin.close()
 ```
