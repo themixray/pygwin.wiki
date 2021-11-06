@@ -213,7 +213,7 @@ pygwin.ui.entry(hint='',fontSize=30,font=_df,
 
 Returns **widget**
 ### Get text
-Get text to entry
+Get text from entry
 ```python
 entry.get()
 ```
@@ -234,6 +234,45 @@ entry.delete(symbols=1)
 * **symbols** Symbols count
 
 Returns **None**
+## Key selector
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization an keySelect
+```python
+pygwin.ui.keySelect(keyBefore='',fontSize=30,
+                font=_df,width=None,height=None,
+                bg=(70,70,70),fg=(180,180,200),
+                afg=(200,200,200),abg=(50,50,50),
+                hintColor=(100,100,100),
+                lineColor=(200,200,200),
+                borderColor=(50,50,50),
+                borderWidth=5,maxSymbols=None,
+                whitelist=None,blacklist=[])
+```
+* **keyBefore** Preinserted text
+* **fontSize** Font size
+* **font** Font
+* **width** Key selector width
+* **height** Key selector height
+* **bg** Key selector background color
+* **fg** Key selector foreground color
+* **afg** Key selector active foreground color
+* **abg** Key selector active background color
+* **hintColor** Key selector hint font color
+* **lineColor** Key selector tick line color
+* **borderColor** Border color
+* **borderWidth** Border width
+* **maxSymbols** Max symbols to insert
+* **whitelist** Whitelist to insert
+* **blacklist** Blacklist to insert
+
+Returns **widget**
+### Get key
+Get key from key selector
+```python
+keySelect.get()
+```
+Returns **str**
 ## Loading bar
 **This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
 ### Init
