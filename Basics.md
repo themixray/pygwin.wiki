@@ -1,11 +1,12 @@
 ## Create
 Create window.
 ```python
-pygwin.create(title=None, size=(0,0), icon=None)
+pygwin.create(title=None, size=(0,0), icon=None, kivy=False)
 ```
 * **title** Window title
 * **size** Window size
 * **icon** Window icon path
+* **kivy** Create a window using kivy.
 
 Returns **win**
 ## Close
