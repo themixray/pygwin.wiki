@@ -1,12 +1,14 @@
 ## Create
 Create window.
 ```python
-pygwin.create(title=None, size=(0,0), icon=None, resizable=False)
+pygwin.create(title=None,size=(0,0),icon=None, 
+              resizable=False,noframe=False)
 ```
 * **title** Window title
 * **size** Window size
 * **icon** Window icon path
 * **resizable** Is window resizable.
+* **noframe** Create window without frame.
 
 Returns **win**
 ## Close
