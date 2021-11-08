@@ -1,5 +1,12 @@
 ## Create
-[Create window tray.](https://github.com/themixray/pygwin/wiki/Window#tray)
+Create tray
+```python
+tray(tooltip, iconpath)
+```
+* **tooltip** Tray tooltip.
+* **iconpath** Tray icon path.
+
+Returns **tray**
 ## Start
 Start tray loop
 ```python
