@@ -1,5 +1,5 @@
 ## Create
-[Create window tray](https://github.com/themixray/pygwin/wiki/Window#tray)
+[Create window tray.](https://github.com/themixray/pygwin/wiki/Window#tray)
 ## Start
 Start tray loop
 ```python
