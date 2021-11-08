@@ -1,4 +1,3 @@
-Welcome to the pygwin docs!
 ## How To Install
 1. [Download](https://github.com/themixray/pygwin/archive/refs/heads/main.zip) the library.
 2. Run setup.bat (python setup.py install).
