@@ -126,3 +126,9 @@ win.screenshot(path)
 * **path** Destination path
 
 Returns **str**
+## Tray
+Get window tray
+```python
+win.tray
+```
+Returns **tray**
