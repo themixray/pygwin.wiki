@@ -230,10 +230,65 @@ entry.insert(text)
 * **text** Text
 
 Returns **None**
+
 ### Delete
 Delete symbols from entry
 ```python
 entry.delete(symbols=1)
+```
+* **symbols** Symbols count
+
+Returns **None**
+## Textarea
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization an textarea
+```python
+pygwin.ui.textarea(hint='',fontSize=30,
+                 font=_df,width=None,bg=(70,70,70),
+                 fg=(180,180,200),afg=(200,200,200),
+                 abg=(50,50,50),hintColor=(100,100,100),
+                 lineColor=(200,200,200),
+                 borderColor=(50,50,50),
+                 borderWidth=5,maxSymbols=None,
+                 whitelist=None,blacklist=[])
+```
+* **hint** Entry hint
+* **fontSize** Font size
+* **font** Font
+* **width** Entry width
+* **bg** Entry background color
+* **fg** Entry foreground color
+* **afg** Entry active foreground color
+* **abg** Entry active background color
+* **hintColor** Entry hint font color
+* **lineColor** Entry tick line color
+* **borderColor** Border color
+* **borderWidth** Border width
+* **maxSymbols** Max symbols to insert
+* **whitelist** Whitelist to insert
+* **blacklist** Blacklist to insert
+
+Returns **widget**
+### Get text
+Get text from textarea
+```python
+textarea.get()
+```
+Returns **str**
+### Insert
+Insert text to textarea
+```python
+textarea.insert(text)
+```
+* **text** Text
+
+Returns **None**
+
+### Delete
+Delete symbols from textarea
+```python
+textarea.delete(symbols=1)
 ```
 * **symbols** Symbols count
 
