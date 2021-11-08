@@ -1,10 +1,5 @@
 ## Create
-Create window tray
-```python
-pygwin.create().tray
-win.tray
-```
-Returns **tray**
+[Create window tray](https://github.com/themixray/pygwin/wiki/Window#tray)
 ## Start
 Start tray loop
 ```python
