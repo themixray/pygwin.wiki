@@ -1,5 +1,5 @@
-## Create
-Create tray
+## Init
+Initialization a tray
 ```python
 tray(tooltip, iconpath)
 ```
