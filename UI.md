@@ -84,6 +84,16 @@ menu.getWidgets(page=0)
 * **page** Page name
 
 Returns **list**
+### Set widget pos
+Set widget position.
+```python
+menu.setWidgetPos(index, pos, page=0)
+```
+* **index** Widget index
+* **pos** New widget position
+* **page** Widget page
+
+Returns **None**
 ## Widget
 ### Init
 Initialization a widget
