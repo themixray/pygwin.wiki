@@ -3,7 +3,7 @@
 import pygwin
 
 win = pygwin.create('UI example',(300,260))
-menu = pygwin.ui.base(win)
+base = pygwin.ui.base(win)
 
 base.put(pygwin.ui.label('Label'),(10,10))
 base.put(pygwin.ui.button('Button'),(10,50))
