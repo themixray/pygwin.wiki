@@ -1,7 +1,7 @@
 ## How To Install
-1. [Download](https://github.com/themixray/pygwin/archive/refs/heads/main.zip) the library.
-2. Run setup.bat ([pip install pygwin0](https://pypi.org/project/pygwin0)).
-3. Complete!
+```
+pip install pygwin0
+```
 ## Quick Start
 A simple game.
 ```python
