@@ -1,11 +1,6 @@
 ## How To Install
-### Windows
 ```
 python -m pip install pygwin0 --upgrade
-```
-### Linux
-```
-python3 -m pip install pygwin0 --upgrade
 ```
 ## Quick Start
 A simple game.
