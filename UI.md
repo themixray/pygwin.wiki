@@ -33,26 +33,26 @@ while run:
 pygwin.close()
 ```
 ![Window](https://media.discordapp.net/attachments/899333770975543326/905457177102258176/unknown.png)
-## Menu
+## Base
 ### Init
-Initialization a menu
+Initialization a base
 ```python
-pygwin.ui.menu(win, bg=(128,128,128))
+pygwin.ui.base(win, bg=(128,128,128))
 ```
-* **win** Window/Surface for menu
-* **bg** Background color of menu
+* **win** Window/Surface for base
+* **bg** Background color of base
 
 Returns **menu**
 ### Draw
-Draw menu
+Draw base
 ```python
-menu.draw()
+base.draw()
 ```
 Returns **None**
 ### Put
-Put widget to the menu
+Put widget to the base
 ```python
-menu.put(widget, (x, y), page=0)
+base.put(widget, (x, y), page=0)
 ```
 * **widget** Widget
 * **x** Widget x
@@ -63,7 +63,7 @@ Returns **None**
 ### Select page
 Select local page
 ```python
-menu.selectPage(page)
+base.selectPage(page)
 ```
 * **page** Page name
 
@@ -71,7 +71,7 @@ Returns **None**
 ### Get page
 Get local page
 ```python
-menu.getPage(page)
+base.getPage(page)
 ```
 * **page** Page name
 
@@ -79,7 +79,7 @@ Returns **str**
 ### Get widgets
 Get page widgets
 ```python
-menu.getWidgets(page=0)
+base.getWidgets(page=0)
 ```
 * **page** Page name
 
@@ -87,7 +87,7 @@ Returns **list**
 ### Set widget pos
 Set widget position.
 ```python
-menu.setWidgetPos(index, pos, page=0)
+base.setWidgetPos(index, pos, page=0)
 ```
 * **index** Widget index
 * **pos** New widget position
