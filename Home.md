@@ -1,6 +1,7 @@
 ## How To Install
 ```
-python -m pip install pygwin0 --upgrade
+python -m pip uninstall pygwin0
+python -m pip install pygwin0
 ```
 ## Quick Start
 A simple game.
