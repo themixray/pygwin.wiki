@@ -8,7 +8,7 @@
 python -m pip uninstall pygwin0
 python -m pip install pygwin0
 ```
-## Quick Start
+### Example
 A simple game.
 ```python
 import pygwin
