@@ -1,9 +1,9 @@
 ## How To Install
-### setup.py
+#### setup.py
 1. [Download](https://github.com/themixray/pygwin/archive/refs/heads/main.zip) the library
 2. Run setup.bat (python setup.py install)
 3. Complete!
-### pip
+#### pip
 ```
 python -m pip uninstall pygwin0
 python -m pip install pygwin0
