@@ -191,8 +191,8 @@ pygwin.ui.button(text,func=lambda:None,fontSize=30,
 * **width** Button width
 * **height** Button height
 * **bg** Button background color
-* **fg** Button foreground color
-* **afg** Button active foreground color
+* **fg** Button font color
+* **afg** Button active font color
 * **abg** Button active background color
 * **borderColor** Border color
 * **borderWidth** Border width
@@ -219,8 +219,8 @@ pygwin.ui.entry(hint='',fontSize=30,font=_df,
 * **width** Entry width
 * **height** Entry height
 * **bg** Entry background color
-* **fg** Entry foreground color
-* **afg** Entry active foreground color
+* **fg** Entry font color
+* **afg** Entry active font color
 * **abg** Entry active background color
 * **hintColor** Entry hint font color
 * **lineColor** Entry tick line color
@@ -273,8 +273,8 @@ pygwin.ui.textarea(hint='',fontSize=30,
 * **font** Font
 * **width** Entry width
 * **bg** Entry background color
-* **fg** Entry foreground color
-* **afg** Entry active foreground color
+* **fg** Entry font color
+* **afg** Entry active font color
 * **abg** Entry active background color
 * **hintColor** Entry hint font color
 * **lineColor** Entry tick line color
@@ -329,8 +329,8 @@ pygwin.ui.keySelect(keyBefore='',fontSize=30,
 * **width** Key selector width
 * **height** Key selector height
 * **bg** Key selector background color
-* **fg** Key selector foreground color
-* **afg** Key selector active foreground color
+* **fg** Key selector font color
+* **afg** Key selector active font color
 * **abg** Key selector active background color
 * **hintColor** Key selector hint font color
 * **lineColor** Key selector tick line color
@@ -409,7 +409,7 @@ pygwin.ui.slider(width,
 ```
 * **width** Slider width/height
 * **bg** Slider background color
-* **fg** Slider foreground color
+* **fg** Slider font color
 * **horizontal** Is slider horizontal
 
 Returns **widget**
@@ -442,8 +442,8 @@ pygwin.ui.checkBox(width=50,
 ```
 * **width** Checkbox size
 * **bg** Checkbox background color
-* **fg** Checkbox foreground color
-* **afg** Checkbox active foreground color
+* **fg** Checkbox font color
+* **afg** Checkbox active font color
 * **abg** Checkbox active background color
 * **borderColor** Checkbox border color
 * **borderWidth** Checkbox border width
@@ -463,3 +463,28 @@ checkBox.set(x)
 * **x** Checkbox value
 
 Returns **None**
+## Tip
+**This class inherits the [widget](https://github.com/themixray/pygwin/wiki/UI#widget) class**
+### Init
+Initialization a tip
+```python
+pygwin.ui.tip(text,responceWidth,
+              responceHeight,fontSize=15,
+              font=_df,borderColor=(180,180,50),
+              borderWidth=2,bg=(255,255,128),
+              fg=(35,35,5),waitBeforeShowing=0,
+              tipPosRelativeCursor=(10,10))
+```
+* **text** Tip text
+* **responceWidth** The width of the tip response area
+* **responceHeight** The height of the tip response area
+* **font** Text font
+* **fontSize** Font size
+* **borderColor** Tip border color
+* **borderWidth** Tip border width
+* **bg** Tip background color
+* **fg** Tip font color
+* **waitBeforeShowing** Time (fps*seconds) before showing the hint
+* **tipPosRelativeCursor** The position of the hint relative to the mouse cursor
+
+Returns **widget**
