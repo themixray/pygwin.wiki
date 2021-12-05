@@ -17,7 +17,7 @@ win = pygwin.create('A Simple Game', (500,500))
 
 player = [250,250]
 apple = pygwin.rect(random.randint(0,490),
-                    random.randint(0,490),20,20)
+              random.randint(0,490),20,20)
 count = 0
 
 run = True
