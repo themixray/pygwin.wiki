@@ -1,14 +1,13 @@
 ## How To Install
-#### setup.py
+### Stable
+```
+pip install --upgrade pgw
+```
+### Latest
 1. [Download](https://github.com/themixray/pygwin/archive/refs/heads/main.zip) the library
 2. Run setup.bat (python setup.py install)
 3. Complete!
-#### pip
-```
-python -m pip uninstall pygwin0
-python -m pip install pygwin0
-```
-### Example
+## Example
 A simple game.
 ```python
 import pygwin
