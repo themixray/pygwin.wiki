@@ -23,6 +23,7 @@ ta.focus = True
 ta._generate()
 ta.focus = False
 base.put(ta,(10,255))
+base.put(pygwin.ui.tip('textarea',*ta.surface.size),(10,255))
 
 run = True
 while run:
