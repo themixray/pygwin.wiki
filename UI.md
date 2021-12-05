@@ -78,10 +78,8 @@ Returns **None**
 ### Get page
 Get local page
 ```python
-base.getPage(page)
+base.getPage()
 ```
-* **page** Page name
-
 Returns **str**
 ### Get widgets
 Get page widgets
