@@ -39,7 +39,7 @@ while run:
     win.update(30)
 pygwin.close()
 ```
-![Window](https://media.discordapp.net/attachments/899333770975543326/916989396937506866/unknown.png)
+![Window](https://media.discordapp.net/attachments/899333770975543326/916989695542587392/unknown.png)
 ## Base
 ### Init
 Initialization a base
