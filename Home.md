@@ -53,7 +53,7 @@ while run:
 
     if playerRect.collide(apple):
         apple = pygwin.rect(random.randint(0,490),
-                            random.randint(0,490),20,20)
+                      random.randint(0,490),20,20)
         count += 1
 
     win.update(60)
