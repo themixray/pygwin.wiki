@@ -15,7 +15,7 @@ Returns **surface**
 ### Size
 Render the font
 ```python
-font.size(text,size,color,newLineSpace=5,
+font.size(text,size,newLineSpace=5,
             italic=False,bold=False,underline=False)
 ```
 Returns **tuple**
