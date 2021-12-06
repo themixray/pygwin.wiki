@@ -18,7 +18,7 @@ win = pygwin.create('A Simple Game', (500,500)) # Creating window
 player = [250,250] # Player position
 apple = pygwin.rect(random.randint(0,490),
               random.randint(0,490),20,20) # Apple rect
-count = 0 # Player count
+score = 0 # Player score
 
 run = True # Is loop running
 while run: # Creating loop
@@ -31,7 +31,7 @@ while run: # Creating loop
     win.draw.rect((0,0,0),playerRect) # Drawing player rect
     win.draw.rect((200,50,50),apple) # Drawing apple rect
 
-    win.blit(count,(0,0)) # Writing player count
+    win.blit(score,(0,0)) # Writing player score
 
     if pygwin.keyboard.isPressed('w'): # If keyboard key w pressed
         player[1] -= 5 # Player position up
@@ -54,7 +54,7 @@ while run: # Creating loop
     if playerRect.collide(apple): # If player rect collide apple rect
         apple = pygwin.rect(random.randint(0,490),
                       random.randint(0,490),20,20) # Change apple rect
-        count += 1 # Update player count
+        score += 1 # Update player score
 
     win.update(60) # Update window
 pygwin.close() # Close pygwin
