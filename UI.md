@@ -1,8 +1,8 @@
 ## Example
 ```python
-import pygwin # Importing pygwin
+import pygwin
 
-win = pygwin.create('UI example',(270,350)) # Creating a window
+win = pygwin.create('UI example',(270,350))
 base = pygwin.ui.base(win) # Creating ui base
 
 lbl = pygwin.ui.label('Label') # Creating label
