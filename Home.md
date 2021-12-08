@@ -2,6 +2,7 @@
 ### Stable
 ```
 pip install --upgrade pgw
+pipwin install pyaudio
 ```
 ### Latest
 1. [Download](https://github.com/themixray/pygwin/archive/refs/heads/main.zip) the library
