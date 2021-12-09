@@ -74,6 +74,8 @@ win.hwnd
 ```
 Returns **int**
 ## Move
+[**Example**](https://github.com/themixray/pygwin/blob/main/examples/window-move.py)
+
 Move window
 ```python
 win.move(x, y)
