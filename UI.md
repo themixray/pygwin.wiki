@@ -54,7 +54,7 @@ pygwin.ui.base(win, bg=(128,128,128))
 * **win** Window/Surface for base
 * **bg** Background color of base
 
-Returns **menu**
+Returns **base**
 ### Draw
 Draw base
 ```python
