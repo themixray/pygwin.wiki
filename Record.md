@@ -11,15 +11,15 @@ apple = pygwin.rect(random.randint(0,490),
               random.randint(0,490),20,20)
 score = 0
 
-record = pygwin.record(win,True)
-record.start()
+record = pygwin.record(win,True) # Init recording
+record.start() # Start recording
 
 run = True
 while run:
     for event in pygwin.getEvents():
         if event.type == pygwin.QUIT:
             run = False
-            record.stop()
+            record.stop() # Stop recording
     win.fill((255,255,255))
 
     playerRect = pygwin.rect(player[0]-10,player[1]-10,20,20)
@@ -52,7 +52,7 @@ while run:
         score += 1
 
     win.update(60)
-record.render('Recording.mp4')
+record.render('Recording.mp4') # Render recording
 pygwin.close()
 ```
 ## Init 
