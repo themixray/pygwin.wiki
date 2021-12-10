@@ -1,6 +1,6 @@
 ## Get pressed
 **Aliases:** gprs, getbtns
-            'getPosition':['gpos','getpos']}
+
 Get buttons pressed.
 ```python
 pygwin.mouse.getPressed()
