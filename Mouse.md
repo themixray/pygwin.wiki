@@ -1,5 +1,6 @@
 ## Get pressed
 **Aliase:** gprs
+
 Get buttons pressed.
 ```python
 pygwin.mouse.getPressed()
@@ -7,6 +8,7 @@ pygwin.mouse.getPressed()
 Returns **dict**
 ## Is pressed
 **Aliase:** isprs
+
 Is button pressed.
 ```python
 pygwin.mouse.isPressed(x)
@@ -16,6 +18,7 @@ pygwin.mouse.isPressed(x)
 Returns **bool**
 ## Get position
 **Aliase:** gpos
+
 Get mouse position.
 ```python
 pygwin.mouse.getPosition()
@@ -23,6 +26,7 @@ pygwin.mouse.getPosition()
 Returns **tuple**
 ## Set position
 **Aliase:** spos
+
 Set mouse position.
 ```python
 pygwin.mouse.setPosition((x,y))
