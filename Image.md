@@ -22,7 +22,7 @@ pygwin.image.toBytes(surface)
 ```
 * **surface** Surface.
 
-Returns **str**
+Returns **bytes**
 ## From bytes
 Surface from bytes.
 ```python
