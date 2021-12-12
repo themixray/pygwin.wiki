@@ -130,6 +130,7 @@ win.screenshot(path)
 Returns **str**
 ## Tray
 Get window tray.
+
 **This variable will not exist if the icon is not specified when creating win.**
 ```python
 win.tray
