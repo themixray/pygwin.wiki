@@ -16,7 +16,7 @@ Returns **dict**
 ## Joysticks
 Gamepad joysticks
 
-<table>
+<table align="center">
 <thead>
   <tr>
     <th colspan="3"><span style="font-weight:bold">Direction Table</span></th>
