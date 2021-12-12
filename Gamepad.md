@@ -15,12 +15,42 @@ pygwin.gamepad.getPressed()
 Returns **dict**
 ## Joysticks
 Gamepad joysticks
-| **Direction** |  **X** |  **Y** |
-|:-------------:|:------:|:------:|
-|       Up      |    0   |  32767 |
-|      Down     |    0   | -32767 |
-|      Left     | -32767 |    0   |
-|     Right     |  32767 |    0   |
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3"><span style="font-weight:bold">Direction Table</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><span style="font-weight:bold">Direction</span></td>
+    <td><span style="font-weight:bold">X</span></td>
+    <td><span style="font-weight:bold">Y</span></td>
+  </tr>
+  <tr>
+    <td>Up</td>
+    <td>0</td>
+    <td>32767</td>
+  </tr>
+  <tr>
+    <td>Down</td>
+    <td>0</td>
+    <td>-32767</td>
+  </tr>
+  <tr>
+    <td>Left</td>
+    <td>-32767</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Right</td>
+    <td>32767</td>
+    <td>0</td>
+  </tr>
+</tbody>
+</table>
+
 ### Left joystick
 ```python
 pygwin.gamepad.leftJoystick
