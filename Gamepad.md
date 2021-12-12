@@ -13,6 +13,18 @@ Get buttons pressed
 pygwin.gamepad.getPressed()
 ```
 Returns **dict**
+## Joysticks
+Gamepad joysticks
+### Left joystick
+```python
+pygwin.gamepad.leftJoystick
+```
+Returns **list**
+### Right joystick
+```python
+pygwin.gamepad.rightJoystick
+```
+Returns **list**
 ## Reset
 Reset gamepad
 ```python
