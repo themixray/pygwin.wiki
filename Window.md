@@ -135,3 +135,15 @@ Get window tray.
 win.tray
 ```
 Returns **tray**
+## Deny drag
+Prohibit dragging the window.
+```python
+win.denyDrag()
+```
+Returns **None**
+## Allow drag
+Allow dragging the window.
+```python
+win.allowDrag()
+```
+Returns **None**
