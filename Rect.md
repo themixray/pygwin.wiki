@@ -26,3 +26,13 @@ rect.contains(x, y)
 * **y** y.
 
 Returns **bool**
+## Get pos
+```python
+rect[:2]
+```
+Returns **list**
+## Get size
+```python
+rect[2:]
+```
+Returns **list**
