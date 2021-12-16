@@ -25,7 +25,7 @@ pygwin.getEvents()
 Returns **list**
 ## Events
 ```
-Event⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀Parameters
+Event                    Parameters
 ```
 ```
 QUIT              
