@@ -64,7 +64,7 @@ pygwin.mouse.setCursor(size,hotspot,xormasks,andmasks)
 Returns **None**
 ## Cursors
 ```
-Constant⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀Description
+Constant⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀Description
 ```
 ```
 pygame.SYSTEM_CURSOR_HAND        hand
