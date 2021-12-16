@@ -62,6 +62,24 @@ pygwin.mouse.setCursor(size,hotspot,xormasks,andmasks)
 * **andmasks** Cursor andmasks
 
 Returns **None**
+## Cursors
+```
+Constant⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀        Description
+```
+```
+pygame.SYSTEM_CURSOR_HAND        hand
+pygame.SYSTEM_CURSOR_WAIT        wait
+pygame.SYSTEM_CURSOR_ARROW       arrow
+pygame.SYSTEM_CURSOR_IBEAM       i-beam
+pygame.SYSTEM_CURSOR_CROSSHAIR   crosshair
+pygame.SYSTEM_CURSOR_NO          slashed circle or crossbones
+pygame.SYSTEM_CURSOR_SIZEWE      double arrow pointing west and east
+pygame.SYSTEM_CURSOR_SIZENS      double arrow pointing north and south
+pygame.SYSTEM_CURSOR_WAITARROW   small wait cursor (or wait if not available)
+pygame.SYSTEM_CURSOR_SIZENWSE    double arrow pointing northwest and southeast
+pygame.SYSTEM_CURSOR_SIZENESW    double arrow pointing northeast and southwest
+pygame.SYSTEM_CURSOR_SIZEALL     four pointed arrow pointing north, south, east, and west
+```
 ## Get cursor
 Get mouse cursor.
 ```python
