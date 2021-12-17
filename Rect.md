@@ -9,6 +9,8 @@ pygwin.rect(x,y,w,h)
 * **h** Rect height
 
 Returns **rect**
+## Structure
+![Structure](https://media.discordapp.net/attachments/899333770975543326/921439731957530664/rect-structure.png?width=891&height=676) 
 ## Collide
 Is collide rect.
 ```python
