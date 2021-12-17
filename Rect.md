@@ -36,3 +36,17 @@ Returns **list**
 rect[2:]
 ```
 Returns **list**
+## Parameters
+```python
+rect.x == rect.left
+rect.y == rect.up
+
+rect.r == rect.right
+rect.d == rect.down
+
+rect.w == rect.width
+rect.h == rect.height
+
+rect.c == rect.center
+rect.c == rect.middle
+```
