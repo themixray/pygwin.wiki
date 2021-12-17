@@ -22,7 +22,7 @@ surface.getPixel(x, y)
 * **x** Pixel x
 * **y** Pixel y
 
-Returns **tuple**
+Returns **color**
 ## Set pixel color
 Set color to pixel.
 ```python
