@@ -25,6 +25,6 @@ Returns **tuple**
 ## Inverse
 Get inverse color
 ```python
-color.inverse
+color.inverse()
 ```
 Returns **color**
