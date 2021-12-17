@@ -49,4 +49,5 @@ rect.h == rect.height
 
 rect.c == rect.center
 rect.c == rect.middle
+rect.c == (rect.cx,rect.cy)
 ```
