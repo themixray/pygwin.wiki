@@ -4,6 +4,8 @@ Initialization a font
 ```python
 pygwin.font.font(path)
 ```
+* **path** Font path
+
 Returns **font**
 ### Render
 Render the font
