@@ -28,7 +28,7 @@ pygwin.keyboard.isPressedByID(id)
 Returns **bool**
 ## Constans
 ```
-Constant      ASCII   Description       ID
+Constant      ASCII   Description        ID
 ```
 ```
 K_BACKSPACE    \b      backspace         8
