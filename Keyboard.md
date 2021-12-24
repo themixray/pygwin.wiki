@@ -26,7 +26,7 @@ pygwin.keyboard.isPressedByID(id)
 * **id** Key ID
 
 Returns **bool**
-Constans
+**Constans**
 ```
 Constant      ASCII   Description       ID
 ```
