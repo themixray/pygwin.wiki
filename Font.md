@@ -38,6 +38,8 @@ Returns **tuple**
 ```python
 pygwin.font.sysFont(name)
 ```
+* **name** System font name
+
 Returns **font**
 ## Default Font
 ```python
