@@ -2,7 +2,6 @@
 ### Stable
 ```
 pip install --upgrade pgw
-
 ```
 ### Latest
 1. [Download](https://github.com/themixray/pygwin/archive/refs/heads/main.zip) the library
