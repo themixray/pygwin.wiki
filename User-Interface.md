@@ -413,8 +413,8 @@ pygwin.ui.slider(width,
                  horizontal=True)
 ```
 * **width** Slider width/height
-* **bg** Slider background color
-* **fg** Slider font color
+* **bg** Slider line color
+* **fg** Slider circle color
 * **horizontal** Is slider horizontal
 
 Returns **widget**
