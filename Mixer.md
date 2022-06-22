@@ -117,7 +117,3 @@ music.pos = pos
 * **pos** Music position
 
 Returns **int**
-
-# EXCEPTION
-IF YOU GOT A PYDUB'S EXCEPTION,
-SET `pygwin.mixer.ffmpeg` TO `PATH TO FFMPEG.EXE`
