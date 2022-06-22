@@ -75,10 +75,10 @@ Pause music.
 music.pause()
 ```
 Returns **None**
-### Release
-Release music.
+### Resume
+Resume music.
 ```python
-music.release()
+music.resume()
 ```
 Returns **None**
 ### Queue
